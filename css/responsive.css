@@ -1,0 +1,164 @@
+/* ==========================================================================
+   GameZone - Responsive Layout Stylesheet
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .arena-body {
+    grid-template-columns: 1fr;
+  }
+
+  .arena-instructions {
+    order: 2;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    margin-inline: auto;
+  }
+
+  .hero-actions,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    max-width: 520px;
+    margin-inline: auto;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info .section-title,
+  .contact-info .section-desc {
+    text-align: center;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 4rem 0;
+  }
+
+  .nav-links,
+  .nav-cta {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .games-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    max-width: 100%;
+  }
+
+  .filter-pills {
+    justify-content: center;
+  }
+
+  .game-modal {
+    padding: 0.45rem;
+  }
+
+  .game-arena-shell {
+    max-height: 97vh;
+  }
+
+  .arena-header {
+    padding: 0.75rem 0.9rem;
+  }
+
+  .arena-header-left {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .arena-title {
+    font-size: 1rem;
+  }
+
+  .arena-body {
+    padding: 0.85rem;
+    gap: 0.9rem;
+  }
+
+  .arena-stage-wrapper {
+    min-height: 340px;
+    padding: 0.65rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: min(1200px, 100% - 1.5rem);
+  }
+
+  .games-grid,
+  .features-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    padding-top: 2.75rem;
+  }
+
+  .stat-pill {
+    flex: 1 1 100px;
+    min-width: 0;
+    align-items: center;
+  }
+
+  .arena-controls {
+    margin-left: auto;
+  }
+
+  .hud-stat {
+    min-width: 76px;
+    padding: 0.3rem 0.6rem;
+  }
+
+  .ttt-scoreboard {
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+  }
+
+  .rps-arena {
+    padding: 0.85rem 0.65rem;
+  }
+
+  .rps-hand-display {
+    width: 68px;
+    height: 68px;
+    font-size: 2rem;
+  }
+
+  .contact-form {
+    padding: 1.35rem;
+  }
+}

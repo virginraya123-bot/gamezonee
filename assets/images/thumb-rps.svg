@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" fill="#090d20"/>
+  <circle cx="130" cy="120" r="85" fill="#22d3ee" fill-opacity="0.1"/>
+  <circle cx="270" cy="120" r="85" fill="#a855f7" fill-opacity="0.12"/>
+  <!-- Three Neon Token Badges -->
+  <!-- Rock -->
+  <g transform="translate(56, 72)">
+    <circle cx="44" cy="44" r="40" fill="#121a3a" stroke="#3b82f6" stroke-width="2.5"/>
+    <polygon points="44,20 64,34 58,60 30,60 24,34" fill="#3b82f6" fill-opacity="0.25" stroke="#60a5fa" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <!-- Paper -->
+  <g transform="translate(156, 54)">
+    <circle cx="44" cy="44" r="44" fill="#16143b" stroke="#a855f7" stroke-width="2.8"/>
+    <rect x="27" y="23" width="34" height="42" rx="5" fill="#a855f7" fill-opacity="0.2" stroke="#c084fc" stroke-width="2.5"/>
+    <line x1="35" y1="36" x2="53" y2="36" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="35" y1="45" x2="53" y2="45" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="35" y1="54" x2="46" y2="54" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Scissors -->
+  <g transform="translate(256, 72)">
+    <circle cx="44" cy="44" r="40" fill="#0f2238" stroke="#22d3ee" stroke-width="2.5"/>
+    <circle cx="33" cy="57" r="7" stroke="#22d3ee" stroke-width="2.5"/>
+    <circle cx="55" cy="57" r="7" stroke="#22d3ee" stroke-width="2.5"/>
+    <line x1="37" y1="51" x2="56" y2="25" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+    <line x1="51" y1="51" x2="32" y2="25" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="200" y="206" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="4">VS CPU ARENA</text>
+</svg>

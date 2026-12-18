@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GameZone — Play six free, fast-paced browser mini-games anytime, anywhere with saved high scores and zero downloads." />
+  <title>GameZone | Level Up Your Play</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Modern Gaming Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/games.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Arcade Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <img src="assets/icons/logo.svg" alt="" class="preloader-logo" />
+      <p class="preloader-text">INITIALIZING GAMEZONE...</p>
+    </div>
+  </div>
+
+  <!-- Animated Cyber Background -->
+  <div class="cyber-bg" aria-hidden="true">
+    <div class="cyber-grid"></div>
+    <div class="cyber-orb orb-purple"></div>
+    <div class="cyber-orb orb-blue"></div>
+    <div class="cyber-orb orb-cyan"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="GameZone Home">
+        <img src="assets/icons/logo.svg" alt="GameZone Logo" class="brand-icon" />
+        <span class="brand-name">GAME<span class="accent-cyan">ZONE</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#games" class="nav-link">Games</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="navSearchBtn" class="icon-btn" title="Search Games" aria-label="Search Games">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" id="soundToggleBtn" class="icon-btn sound-btn" title="Toggle Sound Effects" aria-label="Toggle Sound Effects">
+          <svg class="icon-sound-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg class="icon-sound-off hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <a href="#games" class="btn btn-sm btn-glow nav-cta">Play Now</a>
+
+        <button type="button" id="mobileMenuBtn" class="icon-btn mobile-menu-btn" aria-label="Open Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#games" class="mobile-nav-link">Games</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>INSTANT BROWSER ARCADE PLATFORM</span>
+          </div>
+
+          <h1 class="hero-title">
+            LEVEL UP <br />
+            <span class="gradient-text">YOUR PLAY.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Play your favourite mini-games anytime, anywhere. Zero downloads, instant action, neon visuals, and automatic high-score tracking right in your browser.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#games" class="btn btn-primary btn-glow">
+              <span>Explore Games</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" id="quickPlayBtn" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              <span>Quick Play</span>
+            </button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <span class="stat-value">06</span>
+              <span class="stat-label">Playable Games</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-value" id="totalArcadeScore">0</span>
+              <span class="stat-label">Saved Points</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Free &amp; Instant</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-frame">
+            <img src="assets/images/hero-arcade.svg" alt="Futuristic Neon Arcade Controller" class="hero-illustration" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Catalog Section -->
+    <section id="games" class="games-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">ARCADE CATALOG</span>
+          <h2 class="section-title">Choose Your <span class="gradient-text">Battlefield</span></h2>
+          <p class="section-desc">
+            Six handcrafted mini-games built for smooth 60 FPS browser gameplay across desktop, tablet, and mobile.
+          </p>
+        </div>
+
+        <!-- Search & Category Filter Toolbar -->
+        <div class="games-toolbar glass-panel">
+          <div class="search-box">
+            <svg class="search-box-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="gameSearchInput"
+              class="search-input"
+              placeholder="Search games by name or keyword..."
+              aria-label="Search games by name"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" aria-label="Clear search">&times;</button>
+          </div>
+
+          <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Filter games by category">
+            <button type="button" class="filter-pill active" data-category="all">All</button>
+            <button type="button" class="filter-pill" data-category="Strategy">Strategy</button>
+            <button type="button" class="filter-pill" data-category="Arcade">Arcade</button>
+            <button type="button" class="filter-pill" data-category="Racing">Racing</button>
+            <button type="button" class="filter-pill" data-category="Action">Action</button>
+            <button type="button" class="filter-pill" data-category="Puzzle">Puzzle</button>
+            <button type="button" class="filter-pill" data-category="Casual">Casual</button>
+          </div>
+        </div>
+
+        <!-- Games Grid -->
+        <div id="gamesGrid" class="games-grid"></div>
+
+        <!-- Empty State -->
+        <div id="emptyGamesState" class="empty-state glass-panel hidden">
+          <h3>No Matching Games Found</h3>
+          <p>Try clearing your search or switching back to all categories.</p>
+          <button type="button" id="resetFiltersBtn" class="btn btn-primary btn-sm">Show All Games</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">WHY GAMEZONE</span>
+          <h2 class="section-title">Engineered for <span class="gradient-text">Pure Fun</span></h2>
+          <p class="section-desc">
+            No sign-ups, no clutter, and no waiting. GameZone combines crisp neon aesthetics with responsive HTML5 Canvas and DOM engines.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card glass-panel">
+            <div class="feature-icon cyan-glow">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Instant Browser Play</h3>
+            <p>Launch any mini-game directly in an integrated arena without page reloads or external downloads.</p>
+          </article>
+
+          <article class="feature-card glass-panel">
+            <div class="feature-icon purple-glow">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <h3>Persistent High Scores</h3>
+            <p>Your personal bests and win streaks are automatically saved in localStorage across browser sessions.</p>
+          </article>
+
+          <article class="feature-card glass-panel">
+            <div class="feature-icon blue-glow">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                <path d="M6 12h4"></path>
+                <path d="M8 10v4"></path>
+                <line x1="15" y1="13" x2="15.01" y2="13"></line>
+                <line x1="18" y1="11" x2="18.01" y2="11"></line>
+              </svg>
+            </div>
+            <h3>Desktop &amp; Touch Ready</h3>
+            <p>Play effortlessly with keyboard shortcuts on desktop or built-in responsive touch controls on mobile devices.</p>
+          </article>
+
+          <article class="feature-card glass-panel">
+            <div class="feature-icon cyan-glow">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+            </div>
+            <h3>Dynamic Arcade Audio</h3>
+            <p>Crisp synthesized arcade sound effects react to every move, shot, and victory—with instant mute control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">GET IN TOUCH</span>
+          <h2 class="section-title">Have a Game <span class="gradient-text">Idea?</span></h2>
+          <p class="section-desc">
+            Found a bug, beat a record, or want to suggest the next neon arcade classic? Drop us a transmission anytime.
+          </p>
+
+          <div class="contact-highlights">
+            <div class="contact-item glass-panel">
+              <span class="contact-badge">ARCADE HQ</span>
+              <strong>support@gamezone.arcade</strong>
+            </div>
+            <div class="contact-item glass-panel">
+              <span class="contact-badge">SAVE DATA</span>
+              <div class="save-data-row">
+                <span>Stored locally in your browser</span>
+                <button type="button" id="resetAllScoresBtn" class="btn btn-sm btn-danger-outline">Reset All High Scores</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form glass-panel" novalidate>
+          <div class="form-group">
+            <label for="contactName">Player Name</label>
+            <input type="text" id="contactName" name="name" placeholder="Enter your gamertag or name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" name="email" placeholder="player@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us what you think about GameZone..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-glow btn-full">Send Transmission</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <img src="assets/icons/logo.svg" alt="GameZone Logo" class="brand-icon" />
+          <span class="brand-name">GAME<span class="accent-cyan">ZONE</span></span>
+        </a>
+        <p>Your next-gen browser arcade hub. Built with pure HTML5, CSS3, and Vanilla JavaScript.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Launch</h4>
+        <button type="button" class="footer-game-link" data-launch-game="tictactoe">Tic Tac Toe</button>
+        <button type="button" class="footer-game-link" data-launch-game="snake">Snake Game</button>
+        <button type="button" class="footer-game-link" data-launch-game="car-racing">Car Racing</button>
+        <button type="button" class="footer-game-link" data-launch-game="space-shooter">Space Shooter</button>
+        <button type="button" class="footer-game-link" data-launch-game="memory-match">Memory Match</button>
+        <button type="button" class="footer-game-link" data-launch-game="rock-paper-scissors">Rock Paper Scissors</button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> GameZone Arcade. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Dedicated Game Playing Screen / Modal -->
+  <div id="gameArenaModal" class="game-modal" role="dialog" aria-modal="true" aria-labelledby="arenaTitle" aria-hidden="true">
+    <div class="game-modal-backdrop"></div>
+    <div class="game-arena-shell">
+      <!-- Arena Header -->
+      <div class="arena-header">
+        <div class="arena-header-left">
+          <button type="button" id="backToGamesBtn" class="btn btn-sm btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Back to Games</span>
+          </button>
+
+          <div class="arena-title-group">
+            <span id="arenaCategory" class="arena-category-badge">ARCADE</span>
+            <h2 id="arenaTitle" class="arena-title">Game Title</h2>
+          </div>
+        </div>
+
+        <div class="arena-hud">
+          <div class="hud-stat">
+            <span class="hud-label">SCORE</span>
+            <span id="arenaScore" class="hud-value">0</span>
+          </div>
+          <div class="hud-stat best">
+            <span class="hud-label">BEST</span>
+            <span id="arenaBestScore" class="hud-value">0</span>
+          </div>
+        </div>
+
+        <div class="arena-controls">
+          <button type="button" id="arenaPauseBtn" class="btn btn-sm btn-secondary hidden">Pause</button>
+          <button type="button" id="arenaRestartBtn" class="btn btn-sm btn-primary">Restart</button>
+          <button type="button" id="arenaHelpBtn" class="icon-btn" title="Game Instructions" aria-label="Game Instructions">?</button>
+          <button type="button" id="arenaSoundBtn" class="icon-btn sound-btn" title="Toggle Sound" aria-label="Toggle Sound">
+            <svg class="icon-sound-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            </svg>
+            <svg class="icon-sound-off hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <line x1="23" y1="9" x2="17" y2="15"></line>
+              <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Arena Main Workspace -->
+      <div class="arena-body">
+        <div class="arena-stage-wrapper">
+          <!-- Loading Animation inside Arena -->
+          <div id="arenaLoader" class="arena-loader hidden">
+            <div class="preloader-ring small"></div>
+            <span>LOADING ARENA...</span>
+          </div>
+
+          <!-- Active Game Mount Target -->
+          <div id="gameStage" class="game-stage"></div>
+
+          <!-- Game Over / Victory Popup Overlay -->
+          <div id="gameResultOverlay" class="game-result-overlay hidden" role="alertdialog" aria-live="polite">
+            <div class="result-card glass-panel">
+              <div id="resultBadge" class="result-badge">GAME OVER</div>
+              <h3 id="resultTitle" class="result-title">Well Played!</h3>
+              <p id="resultMessage" class="result-message">Your final score has been recorded.</p>
+              <div id="newHighScoreBanner" class="new-highscore-banner hidden">NEW HIGH SCORE!</div>
+              <div class="result-stats" id="resultStats"></div>
+              <div class="result-actions">
+                <button type="button" id="resultPlayAgainBtn" class="btn btn-primary btn-glow">Play Again</button>
+                <button type="button" id="resultBackBtn" class="btn btn-secondary">Back to Games</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instructions Sidebar / Drawer -->
+        <aside id="arenaInstructions" class="arena-instructions glass-panel">
+          <h3>How to Play</h3>
+          <p id="instructionsSummary" class="instructions-summary"></p>
+          <div class="instructions-block">
+            <h4>Controls</h4>
+            <ul id="instructionsControls" class="instructions-list"></ul>
+          </div>
+          <div class="instructions-block">
+            <h4>Tips &amp; Scoring</h4>
+            <ul id="instructionsTips" class="instructions-list"></ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Core & Game Modules -->
+  <script src="js/main.js"></script>
+  <script src="js/tictactoe.js"></script>
+  <script src="js/snake.js"></script>
+  <script src="js/car-racing.js"></script>
+  <script src="js/space-shooter.js"></script>
+  <script src="js/memory-match.js"></script>
+  <script src="js/rock-paper-scissors.js"></script>
+</body>
+</html>

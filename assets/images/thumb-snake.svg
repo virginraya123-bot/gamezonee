@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <defs>
+    <linearGradient id="snakeBg" x1="0" y1="0" x2="400" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071224"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="snakeBody" x1="70" y1="170" x2="270" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#snakeBg)"/>
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1">
+    <path d="M40 0V240M80 0V240M120 0V240M160 0V240M200 0V240M240 0V240M280 0V240M320 0V240M360 0V240"/>
+    <path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400"/>
+  </g>
+  <!-- Snake Path -->
+  <path d="M72 178H154V118H236V78H276" stroke="url(#snakeBody)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Snake Head -->
+  <rect x="262" y="64" width="32" height="28" rx="9" fill="#22d3ee"/>
+  <circle cx="284" cy="73" r="3" fill="#060714"/>
+  <circle cx="284" cy="83" r="3" fill="#060714"/>
+  <!-- Energy Orb Food -->
+  <circle cx="332" cy="78" r="16" fill="#a855f7" fill-opacity="0.24"/>
+  <circle cx="332" cy="78" r="9" fill="#ec4899"/>
+  <circle cx="329" cy="75" r="2.5" fill="#fdf2f8"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <defs>
+    <radialGradient id="nebula" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#050714" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="240" fill="#050714"/>
+  <rect width="400" height="240" fill="url(#nebula)"/>
+  <!-- Stars -->
+  <circle cx="44" cy="36" r="2" fill="#e2e8f0"/>
+  <circle cx="110" cy="70" r="1.5" fill="#22d3ee"/>
+  <circle cx="330" cy="44" r="2" fill="#a855f7"/>
+  <circle cx="364" cy="148" r="1.8" fill="#e2e8f0"/>
+  <circle cx="72" cy="190" r="2" fill="#3b82f6"/>
+  <circle cx="290" cy="198" r="1.5" fill="#22d3ee"/>
+  <!-- Enemy Ships -->
+  <path d="M116 40L142 54L134 74H98L90 54L116 40Z" fill="#f43f5e"/>
+  <circle cx="116" cy="58" r="5" fill="#0f172a"/>
+  <path d="M284 44L310 58L302 78H266L258 58L284 44Z" fill="#a855f7"/>
+  <circle cx="284" cy="62" r="5" fill="#0f172a"/>
+  <!-- Laser Beams -->
+  <rect x="188" y="92" width="5" height="26" rx="2.5" fill="#22d3ee"/>
+  <rect x="207" y="92" width="5" height="26" rx="2.5" fill="#22d3ee"/>
+  <!-- Player Starfighter -->
+  <polygon points="200,136 232,196 208,186 200,204 192,186 168,196" fill="#3b82f6" stroke="#22d3ee" stroke-width="2.5"/>
+  <polygon points="200,152 209,176 200,171 191,176" fill="#22d3ee"/>
+</svg>
